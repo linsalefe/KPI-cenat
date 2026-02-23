@@ -1,0 +1,332 @@
+id_evento,nome_evento,data_registro,inscritos,valor_inscricao,receita
+1,I Congresso Internacional: Novas Abordagens em Saúde Mental - Cuiaba/MT,2025-08-31,305,210.0,6720.0
+2,III Congresso Internacional: Boas Práticas em Saúde Mental - Maceió,2025-08-31,258,200.0,16400.0
+3,IV Congresso Internacional: Novas Abordagens em Saúde Mental - Belém,2025-08-31,317,210.0,22890.0
+4,Congresso Internacional: Online em Saúde Mental e Direitos Humanos,2025-08-31,312,110.0,4620.0
+5,IV Congresso Internacional Boas Práticas em Saúde Mental - Vitoria/ES,2025-08-31,224,220.0,12540.0
+6,III Congresso Internacional: Boas Práticas em Saúde Mental - Floripa/SC,2025-08-31,216,210.0,11760.0
+3,IV Congresso Internacional: Novas Abordagens em Saúde Mental - Belém,2025-09-01,8,,1640.0
+5,IV Congresso Internacional Boas Práticas em Saúde Mental - Vitoria/ES,2025-09-01,2,,450.0
+6,III Congresso Internacional: Boas Práticas em Saúde Mental - Floripa/SC,2025-09-01,1,,210.0
+7,Congresso Ouvidores Online,2025-09-01,3,,220.0
+2,III Congresso Internacional: Boas Práticas em Saúde Mental - Maceió,2025-09-02,1,,240.0
+3,IV Congresso Internacional: Novas Abordagens em Saúde Mental - Belém,2025-09-02,7,,1447.0
+5,IV Congresso Internacional Boas Práticas em Saúde Mental - Vitoria/ES,2025-09-02,4,,900.0
+6,III Congresso Internacional: Boas Práticas em Saúde Mental - Floripa/SC,2025-09-02,2,,390.0
+7,Congresso Ouvidores Online,2025-09-02,2,,227.0
+2,III Congresso Internacional: Boas Práticas em Saúde Mental - Maceió,2025-09-03,2,,450.0
+3,IV Congresso Internacional: Novas Abordagens em Saúde Mental - Belém,2025-09-03,8,,1550.0
+5,IV Congresso Internacional Boas Práticas em Saúde Mental - Vitoria/ES,2025-09-03,2,,450.0
+6,III Congresso Internacional: Boas Práticas em Saúde Mental - Floripa/SC,2025-09-03,2,,420.0
+7,Congresso Ouvidores Online,2025-09-03,2,,207.0
+2,III Congresso Internacional: Boas Práticas em Saúde Mental - Maceió,2025-09-04,4,,900.0
+3,IV Congresso Internacional: Novas Abordagens em Saúde Mental - Belém,2025-09-04,5,,1040.0
+5,IV Congresso Internacional Boas Práticas em Saúde Mental - Vitoria/ES,2025-09-04,6,,1497.0
+6,III Congresso Internacional: Boas Práticas em Saúde Mental - Floripa/SC,2025-09-04,7,,1467.0
+7,Congresso Ouvidores Online,2025-09-04,5,,514.0
+3,IV Congresso Internacional: Novas Abordagens em Saúde Mental - Belém,2025-09-05,6,,1257.0
+5,IV Congresso Internacional Boas Práticas em Saúde Mental - Vitoria/ES,2025-09-05,8,,2027.0
+6,III Congresso Internacional: Boas Práticas em Saúde Mental - Floripa/SC,2025-09-05,2,,390.0
+7,Congresso Ouvidores Online,2025-09-05,2,,227.0
+3,IV Congresso Internacional: Novas Abordagens em Saúde Mental - Belém,2025-09-06,1,,220.0
+5,IV Congresso Internacional Boas Práticas em Saúde Mental - Vitoria/ES,2025-09-06,2,,450.0
+7,Congresso Ouvidores Online,2025-09-06,2,,120.0
+5,IV Congresso Internacional Boas Práticas em Saúde Mental - Vitoria/ES,2025-09-07,2,,420.0
+7,Congresso Ouvidores Online,2025-09-07,2,,207.0
+3,IV Congresso Internacional: Novas Abordagens em Saúde Mental - Belém,2025-09-08,1,,190.0
+5,IV Congresso Internacional Boas Práticas em Saúde Mental - Vitoria/ES,2025-09-08,4,,960.0
+6,III Congresso Internacional: Boas Práticas em Saúde Mental - Floripa/SC,2025-09-08,2,,430.0
+7,Congresso Ouvidores Online,2025-09-08,1,,197.0
+5,IV Congresso Internacional Boas Práticas em Saúde Mental - Vitoria/ES,2025-09-09,4,,980.0
+7,Congresso Ouvidores Online,2025-09-09,2,,247.0
+5,IV Congresso Internacional Boas Práticas em Saúde Mental - Vitoria/ES,2025-09-10,4,,1010.0
+6,III Congresso Internacional: Boas Práticas em Saúde Mental - Floripa/SC,2025-09-10,1,,230.0
+5,IV Congresso Internacional Boas Práticas em Saúde Mental - Vitoria/ES,2025-09-11,3,,720.0
+6,III Congresso Internacional: Boas Práticas em Saúde Mental - Floripa/SC,2025-09-11,2,,400.0
+7,Congresso Ouvidores Online,2025-09-11,1,,100.0
+5,IV Congresso Internacional Boas Práticas em Saúde Mental - Vitoria/ES,2025-09-12,2,,460.0
+6,III Congresso Internacional: Boas Práticas em Saúde Mental - Floripa/SC,2025-09-12,2,,420.0
+7,Congresso Ouvidores Online,2025-09-12,2,,220.0
+5,IV Congresso Internacional Boas Práticas em Saúde Mental - Vitoria/ES,2025-09-13,2,,460.0
+6,III Congresso Internacional: Boas Práticas em Saúde Mental - Floripa/SC,2025-09-13,1,,420.0
+7,Congresso Ouvidores Online,2025-09-13,2,,220.0
+5,IV Congresso Internacional Boas Práticas em Saúde Mental - Vitoria/ES,2025-09-14,1,,260.0
+6,III Congresso Internacional: Boas Práticas em Saúde Mental - Floripa/SC,2025-09-14,1,,220.0
+7,Congresso Ouvidores Online,2025-09-14,2,,220.0
+5,IV Congresso Internacional Boas Práticas em Saúde Mental - Vitoria/ES,2025-09-15,4,,1040.0
+6,III Congresso Internacional: Boas Práticas em Saúde Mental - Floripa/SC,2025-09-15,4,,890.0
+7,Congresso Ouvidores Online,2025-09-15,1,,100.0
+5,IV Congresso Internacional Boas Práticas em Saúde Mental - Vitoria/ES,2025-09-16,5,,1100.0
+6,III Congresso Internacional: Boas Práticas em Saúde Mental - Floripa/SC,2025-09-16,3,,630.0
+7,Congresso Ouvidores Online,2025-09-16,10,,1000.0
+5,IV Congresso Internacional Boas Práticas em Saúde Mental - Vitoria/ES,2025-09-17,1,,230.0
+6,III Congresso Internacional: Boas Práticas em Saúde Mental - Floripa/SC,2025-09-17,1,,210.0
+7,Congresso Ouvidores Online,2025-09-17,2,,100.0
+5,IV Congresso Internacional Boas Práticas em Saúde Mental - Vitoria/ES,2025-09-18,2,,460.0
+6,III Congresso Internacional: Boas Práticas em Saúde Mental - Floripa/SC,2025-09-18,1,,210.0
+7,Congresso Ouvidores Online,2025-09-18,2,,200.0
+5,IV Congresso Internacional Boas Práticas em Saúde Mental - Vitoria/ES,2025-09-19,2,,460.0
+6,III Congresso Internacional: Boas Práticas em Saúde Mental - Floripa/SC,2025-09-19,1,,210.0
+7,Congresso Ouvidores Online,2025-09-19,2,,200.0
+5,IV Congresso Internacional Boas Práticas em Saúde Mental - Vitoria/ES,2025-09-20,2,,460.0
+6,III Congresso Internacional: Boas Práticas em Saúde Mental - Floripa/SC,2025-09-20,1,,210.0
+7,Congresso Ouvidores Online,2025-09-20,2,,200.0
+5,IV Congresso Internacional Boas Práticas em Saúde Mental - Vitoria/ES,2025-09-21,3,,690.0
+6,III Congresso Internacional: Boas Práticas em Saúde Mental - Floripa/SC,2025-09-21,1,,210.0
+7,Congresso Ouvidores Online,2025-09-21,4,,400.0
+5,IV Congresso Internacional Boas Práticas em Saúde Mental - Vitoria/ES,2025-09-22,1,,220.0
+6,III Congresso Internacional: Boas Práticas em Saúde Mental - Floripa/SC,2025-09-22,3,,600.0
+7,Congresso Ouvidores Online,2025-09-22,1,,100.0
+6,III Congresso Internacional: Boas Práticas em Saúde Mental - Floripa/SC,2025-09-23,3,,600.0
+7,Congresso Ouvidores Online,2025-09-23,1,,100.0
+5,IV Congresso Internacional Boas Práticas em Saúde Mental - Vitoria/ES,2025-09-24,3,,720.0
+7,Congresso Ouvidores Online,2025-09-24,1,,80.0
+5,IV Congresso Internacional Boas Práticas em Saúde Mental - Vitoria/ES,2025-09-25,4,,980.0
+6,III Congresso Internacional: Boas Práticas em Saúde Mental - Floripa/SC,2025-09-25,1,,200.0
+5,IV Congresso Internacional Boas Práticas em Saúde Mental - Vitoria/ES,2025-09-28,6,,1470.0
+6,III Congresso Internacional: Boas Práticas em Saúde Mental - Floripa/SC,2025-09-28,5,,1120.0
+7,Congresso Ouvidores Online,2025-09-28,8,,921.0
+5,IV Congresso Internacional Boas Práticas em Saúde Mental - Vitoria/ES,2025-09-29,1,,230.0
+6,III Congresso Internacional: Boas Práticas em Saúde Mental - Floripa/SC,2025-09-29,8,,1680.0
+7,Congresso Ouvidores Online,2025-09-29,3,,300.0
+5,IV Congresso Internacional Boas Práticas em Saúde Mental - Vitoria/ES,2025-09-30,13,,4230.0
+6,III Congresso Internacional: Boas Práticas em Saúde Mental - Floripa/SC,2025-09-30,4,,1600.0
+7,Congresso Ouvidores Online,2025-09-30,11,,1100.0
+5,IV Congresso Internacional Boas Práticas em Saúde Mental - Vitoria/ES,2025-10-01,1,,230.0
+6,III Congresso Internacional: Boas Práticas em Saúde Mental - Floripa/SC,2025-10-01,1,,210.0
+7,Congresso Ouvidores Online,2025-10-01,2,,220.0
+5,IV Congresso Internacional Boas Práticas em Saúde Mental - Vitoria/ES,2025-10-02,1,,230.0
+5,IV Congresso Internacional Boas Práticas em Saúde Mental - Vitoria/ES,2025-10-03,1,,230.0
+6,III Congresso Internacional: Boas Práticas em Saúde Mental - Floripa/SC,2025-10-03,1,,210.0
+7,Congresso Ouvidores Online,2025-10-03,1,,110.0
+7,Congresso Ouvidores Online,2025-10-04,1,,100.0
+6,III Congresso Internacional: Boas Práticas em Saúde Mental - Floripa/SC,2025-10-05,1,,220.0
+7,Congresso Ouvidores Online,2025-10-05,1,,110.0
+6,III Congresso Internacional: Boas Práticas em Saúde Mental - Floripa/SC,2025-10-06,3,,660.0
+7,Congresso Ouvidores Online,2025-10-06,1,,110.0
+5,IV Congresso Internacional Boas Práticas em Saúde Mental - Vitoria/ES,2025-10-07,1,,230.0
+6,III Congresso Internacional: Boas Práticas em Saúde Mental - Floripa/SC,2025-10-07,3,,660.0
+7,Congresso Ouvidores Online,2025-10-07,1,,110.0
+5,IV Congresso Internacional Boas Práticas em Saúde Mental - Vitoria/ES,2025-10-08,2,,460.0
+6,III Congresso Internacional: Boas Práticas em Saúde Mental - Floripa/SC,2025-10-08,1,,210.0
+7,Congresso Ouvidores Online,2025-10-08,1,,110.0
+9,I Congresso Online Internacional: Boas Práticas em Saúde Mental e Psicologia Clinica,2026-01-01,1,,157.0
+9,I Congresso Online Internacional: Boas Práticas em Saúde Mental e Psicologia Clinica,2026-01-02,2,,140.0
+9,I Congresso Online Internacional: Boas Práticas em Saúde Mental e Psicologia Clinica,2026-01-03,2,,140.0
+9,I Congresso Online Internacional: Boas Práticas em Saúde Mental e Psicologia Clinica,2026-01-04,1,,70.0
+10,II Congresso Internacional: Boas Práticas em Saúde Mental no Cuidado aos Usuários de Álcool e outras Drogas- Belo Horizonte/MG,2026-01-01,2,,567.0
+10,II Congresso Internacional: Boas Práticas em Saúde Mental no Cuidado aos Usuários de Álcool e outras Drogas- Belo Horizonte/MG,2026-01-02,5,,1247.0
+12,"II Congresso Internacional de Boas Práticas em Saúde Mental: Comportamento suicida, autolesão e luto- Curitiba/PR",2026-01-01,8,,2515.0
+12,"II Congresso Internacional de Boas Práticas em Saúde Mental: Comportamento suicida, autolesão e luto- Curitiba/PR",2026-01-02,6,,1574.0
+12,"II Congresso Internacional de Boas Práticas em Saúde Mental: Comportamento suicida, autolesão e luto- Curitiba/PR",2026-01-04,5,,1287.0
+13,VII Congresso Online Internacional: Boas Práticas em Saúde Mental,2026-01-01,1,,70.0
+13,VII Congresso Online Internacional: Boas Práticas em Saúde Mental,2026-01-02,1,,70.0
+13,VII Congresso Online Internacional: Boas Práticas em Saúde Mental,2026-01-04,3,,270.0
+14,VIII Congresso Internacional: Novas Abordagens em Saúde Mental Infantojuvenil- Fortaleza/CE,2026-01-04,1,,210.0
+9,I Congresso Online Internacional: Boas Práticas em Saúde Mental e Psicologia Clinica,2026-01-05,2,,160.0
+10,II Congresso Internacional: Boas Práticas em Saúde Mental no Cuidado aos Usuários de Álcool e outras Drogas- Belo Horizonte/MG,2026-01-05,1,,200.0
+12,"II Congresso Internacional de Boas Práticas em Saúde Mental: Comportamento suicida, autolesão e luto- Curitiba/PR",2026-01-05,7,,2044.0
+14,VIII Congresso Internacional: Novas Abordagens em Saúde Mental Infantojuvenil- Fortaleza/CE,2026-01-05,2,,617.0
+9,I Congresso Online Internacional: Boas Práticas em Saúde Mental e Psicologia Clinica,2026-01-06,3,,230.0
+12,"II Congresso Internacional de Boas Práticas em Saúde Mental: Comportamento suicida, autolesão e luto- Curitiba/PR",2026-01-06,14,,4058.0
+13,VII Congresso Online Internacional: Boas Práticas em Saúde Mental,2026-01-06,2,,247.0
+14,VIII Congresso Internacional: Novas Abordagens em Saúde Mental Infantojuvenil- Fortaleza/CE,2026-01-06,3,,944.0
+10,II Congresso Internacional: Boas Práticas em Saúde Mental no Cuidado aos Usuários de Álcool e outras Drogas- Belo Horizonte/MG,2026-01-06,3,,847.0
+9,I Congresso Online Internacional: Boas Práticas em Saúde Mental e Psicologia Clinica,2026-01-07,5,,457.0
+10,II Congresso Internacional: Boas Práticas em Saúde Mental no Cuidado aos Usuários de Álcool e outras Drogas- Belo Horizonte/MG,2026-01-07,7,,1727.0
+12,"II Congresso Internacional de Boas Práticas em Saúde Mental: Comportamento suicida, autolesão e luto- Curitiba/PR",2026-01-07,8,,2000.0
+14,VIII Congresso Internacional: Novas Abordagens em Saúde Mental Infantojuvenil- Fortaleza/CE,2026-01-07,5,,1247.0
+9,I Congresso Online Internacional: Boas Práticas em Saúde Mental e Psicologia Clinica,2026-01-08,1,,90.0
+10,II Congresso Internacional: Boas Práticas em Saúde Mental no Cuidado aos Usuários de Álcool e outras Drogas- Belo Horizonte/MG,2026-01-08,4,,840.0
+12,"II Congresso Internacional de Boas Práticas em Saúde Mental: Comportamento suicida, autolesão e luto- Curitiba/PR",2026-01-08,5,,1477.0
+13,VII Congresso Online Internacional: Boas Práticas em Saúde Mental,2026-01-08,1,,90.0
+14,VIII Congresso Internacional: Novas Abordagens em Saúde Mental Infantojuvenil- Fortaleza/CE,2026-01-08,6,,1497.0
+9,I Congresso Online Internacional: Boas Práticas em Saúde Mental e Psicologia Clinica,2026-01-11,6,,587.0
+10,II Congresso Internacional: Boas Práticas em Saúde Mental no Cuidado aos Usuários de Álcool e outras Drogas- Belo Horizonte/MG,2026-01-11,3,,807.0
+13,VII Congresso Online Internacional: Boas Práticas em Saúde Mental,2026-01-11,2,,180.0
+14,VIII Congresso Internacional: Novas Abordagens em Saúde Mental Infantojuvenil- Fortaleza/CE,2026-01-11,7,,1550.0
+12,"II Congresso Internacional de Boas Práticas em Saúde Mental: Comportamento suicida, autolesão e luto- Curitiba/PR",2026-01-11,18,,5335.0
+9,I Congresso Online Internacional: Boas Práticas em Saúde Mental e Psicologia Clinica,2026-01-12,1,,70.0
+10,II Congresso Internacional: Boas Práticas em Saúde Mental no Cuidado aos Usuários de Álcool e outras Drogas- Belo Horizonte/MG,2026-01-12,3,,640.0
+12,"II Congresso Internacional de Boas Práticas em Saúde Mental: Comportamento suicida, autolesão e luto- Curitiba/PR",2026-01-12,9,,2190.0
+13,VII Congresso Online Internacional: Boas Práticas em Saúde Mental,2026-01-12,1,,70.0
+14,VIII Congresso Internacional: Novas Abordagens em Saúde Mental Infantojuvenil- Fortaleza/CE,2026-01-12,1,,250.0
+9,I Congresso Online Internacional: Boas Práticas em Saúde Mental e Psicologia Clinica,2026-01-13,5,,390.0
+10,II Congresso Internacional: Boas Práticas em Saúde Mental no Cuidado aos Usuários de Álcool e outras Drogas- Belo Horizonte/MG,2026-01-13,5,,1287.0
+12,"II Congresso Internacional de Boas Práticas em Saúde Mental: Comportamento suicida, autolesão e luto- Curitiba/PR",2026-01-13,9,,2437.0
+14,VIII Congresso Internacional: Novas Abordagens em Saúde Mental Infantojuvenil- Fortaleza/CE,2026-01-13,4,,880.0
+11,IX Congresso Internacional em Novas Abordagens em Saúde Mental - Salvador/BA,2026-01-01,5,,1210.0
+11,IX Congresso Internacional em Novas Abordagens em Saúde Mental - Salvador/BA,2026-01-02,2,,500.0
+11,IX Congresso Internacional em Novas Abordagens em Saúde Mental - Salvador/BA,2026-01-03,6,,1460.0
+11,IX Congresso Internacional em Novas Abordagens em Saúde Mental - Salvador/BA,2026-01-04,1,,250.0
+11,IX Congresso Internacional em Novas Abordagens em Saúde Mental - Salvador/BA,2026-01-05,10,,2784.0
+11,IX Congresso Internacional em Novas Abordagens em Saúde Mental - Salvador/BA,2026-01-06,10,,2871.0
+11,IX Congresso Internacional em Novas Abordagens em Saúde Mental - Salvador/BA,2026-01-07,4,,1157.0
+11,IX Congresso Internacional em Novas Abordagens em Saúde Mental - Salvador/BA,2026-01-08,9,,2594.0
+11,IX Congresso Internacional em Novas Abordagens em Saúde Mental - Salvador/BA,2026-01-09,6,,1834.0
+11,IX Congresso Internacional em Novas Abordagens em Saúde Mental - Salvador/BA,2026-01-10,3,,917.0
+11,IX Congresso Internacional em Novas Abordagens em Saúde Mental - Salvador/BA,2026-01-11,3,,800.0
+11,IX Congresso Internacional em Novas Abordagens em Saúde Mental - Salvador/BA,2026-01-12,4,,1354.0
+11,IX Congresso Internacional em Novas Abordagens em Saúde Mental - Salvador/BA,2026-01-13,7,,1800.0
+13,VII Congresso Online Internacional: Boas Práticas em Saúde Mental,2026-01-13,27,,3224.82
+11,IX Congresso Internacional em Novas Abordagens em Saúde Mental - Salvador/BA,2026-01-14,8,,2000.0
+12,"II Congresso Internacional de Boas Práticas em Saúde Mental: Comportamento suicida, autolesão e luto- Curitiba/PR",2026-01-14,2,,794.0
+13,VII Congresso Online Internacional: Boas Práticas em Saúde Mental,2026-01-14,2,,160.0
+14,VIII Congresso Internacional: Novas Abordagens em Saúde Mental Infantojuvenil- Fortaleza/CE,2026-01-14,1,,210.0
+10,II Congresso Internacional: Boas Práticas em Saúde Mental no Cuidado aos Usuários de Álcool e outras Drogas- Belo Horizonte/MG,2026-01-14,3,,807.0
+13,VII Congresso Online Internacional: Boas Práticas em Saúde Mental,2026-01-14,3,,282.0
+9,I Congresso Online Internacional: Boas Práticas em Saúde Mental e Psicologia Clinica,2026-01-15,2,,180.0
+10,II Congresso Internacional: Boas Práticas em Saúde Mental no Cuidado aos Usuários de Álcool e outras Drogas- Belo Horizonte/MG,2026-01-15,4,,880.0
+11,IX Congresso Internacional em Novas Abordagens em Saúde Mental - Salvador/BA,2026-01-15,4,,1157.0
+12,"II Congresso Internacional de Boas Práticas em Saúde Mental: Comportamento suicida, autolesão e luto- Curitiba/PR",2026-01-15,4,,1000.0
+13,VII Congresso Online Internacional: Boas Práticas em Saúde Mental,2026-01-15,4,,386.6
+9,I Congresso Online Internacional: Boas Práticas em Saúde Mental e Psicologia Clinica,2026-01-18,3,,230.0
+10,II Congresso Internacional: Boas Práticas em Saúde Mental no Cuidado aos Usuários de Álcool e outras Drogas- Belo Horizonte/MG,2026-01-18,4,,1007.0
+11,IX Congresso Internacional em Novas Abordagens em Saúde Mental - Salvador/BA,2026-01-18,26,,6764.0
+12,"II Congresso Internacional de Boas Práticas em Saúde Mental: Comportamento suicida, autolesão e luto- Curitiba/PR",2026-01-18,9,,2484.0
+13,VII Congresso Online Internacional: Boas Práticas em Saúde Mental,2026-01-18,3,,230.0
+14,VIII Congresso Internacional: Novas Abordagens em Saúde Mental Infantojuvenil- Fortaleza/CE,2026-01-18,14,,3454.0
+13,VII Congresso Online Internacional: Boas Práticas em Saúde Mental,2026-01-18,3,,215.58
+9,I Congresso Online Internacional: Boas Práticas em Saúde Mental e Psicologia Clinica,2026-01-19,5,,457.0
+10,II Congresso Internacional: Boas Práticas em Saúde Mental no Cuidado aos Usuários de Álcool e outras Drogas- Belo Horizonte/MG,2026-01-19,6,,1487.0
+11,IX Congresso Internacional em Novas Abordagens em Saúde Mental - Salvador/BA,2026-01-19,15,,4177.0
+12,"II Congresso Internacional de Boas Práticas em Saúde Mental: Comportamento suicida, autolesão e luto- Curitiba/PR",2026-01-19,10,,2714.0
+13,VII Congresso Online Internacional: Boas Práticas em Saúde Mental,2026-01-19,4,,335.0
+14,VIII Congresso Internacional: Novas Abordagens em Saúde Mental Infantojuvenil- Fortaleza/CE,2026-01-19,7,,1686.0
+9,I Congresso Online Internacional: Boas Práticas em Saúde Mental e Psicologia Clinica,2026-01-20,5,,457.0
+10,II Congresso Internacional: Boas Práticas em Saúde Mental no Cuidado aos Usuários de Álcool e outras Drogas- Belo Horizonte/MG,2026-01-20,6,,1654.0
+11,IX Congresso Internacional em Novas Abordagens em Saúde Mental - Salvador/BA,2026-01-20,13,,3277.0
+12,"II Congresso Internacional de Boas Práticas em Saúde Mental: Comportamento suicida, autolesão e luto- Curitiba/PR",2026-01-20,10,,3154.0
+13,VII Congresso Online Internacional: Boas Práticas em Saúde Mental,2026-01-20,1,,157.0
+14,VIII Congresso Internacional: Novas Abordagens em Saúde Mental Infantojuvenil- Fortaleza/CE,2026-01-20,6,,1380.0
+10,II Congresso Internacional: Boas Práticas em Saúde Mental no Cuidado aos Usuários de Álcool e outras Drogas- Belo Horizonte/MG,2026-01-21,2,,607.0
+11,IX Congresso Internacional em Novas Abordagens em Saúde Mental - Salvador/BA,2026-01-21,8,,2471.0
+12,"II Congresso Internacional de Boas Práticas em Saúde Mental: Comportamento suicida, autolesão e luto- Curitiba/PR",2026-01-21,9,,2818.0
+14,VIII Congresso Internacional: Novas Abordagens em Saúde Mental Infantojuvenil- Fortaleza/CE,2026-01-21,8,,1978.0
+9,I Congresso Online Internacional: Boas Práticas em Saúde Mental e Psicologia Clinica,2026-01-22,8,,647.0
+10,II Congresso Internacional: Boas Práticas em Saúde Mental no Cuidado aos Usuários de Álcool e outras Drogas- Belo Horizonte/MG,2026-01-22,2,,440.0
+11,IX Congresso Internacional em Novas Abordagens em Saúde Mental - Salvador/BA,2026-01-22,11,,3157.0
+12,"II Congresso Internacional de Boas Práticas em Saúde Mental: Comportamento suicida, autolesão e luto- Curitiba/PR",2026-01-22,10,,3001.0
+13,VII Congresso Online Internacional: Boas Práticas em Saúde Mental,2026-01-22,3,,210.0
+14,VIII Congresso Internacional: Novas Abordagens em Saúde Mental Infantojuvenil- Fortaleza/CE,2026-01-22,5,,1170.0
+13,VII Congresso Online Internacional: Boas Práticas em Saúde Mental,2026-01-22,3,,257.88
+9,I Congresso Online Internacional: Boas Práticas em Saúde Mental e Psicologia Clinica,2026-01-25,12,,967.0
+10,II Congresso Internacional: Boas Práticas em Saúde Mental no Cuidado aos Usuários de Álcool e outras Drogas- Belo Horizonte/MG,2026-01-25,7,,1767.0
+11,IX Congresso Internacional em Novas Abordagens em Saúde Mental - Salvador/BA,2026-01-25,16,,4431.0
+12,"II Congresso Internacional de Boas Práticas em Saúde Mental: Comportamento suicida, autolesão e luto- Curitiba/PR",2026-01-25,20,,4807.0
+13,VII Congresso Online Internacional: Boas Práticas em Saúde Mental,2026-01-25,5,,407.0
+14,VIII Congresso Internacional: Novas Abordagens em Saúde Mental Infantojuvenil- Fortaleza/CE,2026-01-25,5,,1250.0
+9,I Congresso Online Internacional: Boas Práticas em Saúde Mental e Psicologia Clinica,2026-01-26,9,,777.0
+10,II Congresso Internacional: Boas Práticas em Saúde Mental no Cuidado aos Usuários de Álcool e outras Drogas- Belo Horizonte/MG,2026-01-26,9,,2795.0
+11,IX Congresso Internacional em Novas Abordagens em Saúde Mental - Salvador/BA,2026-01-26,10,,2677.0
+12,"II Congresso Internacional de Boas Práticas em Saúde Mental: Comportamento suicida, autolesão e luto- Curitiba/PR",2026-01-26,14,,3707.0
+13,VII Congresso Online Internacional: Boas Práticas em Saúde Mental,2026-01-26,1,,90.0
+14,VIII Congresso Internacional: Novas Abordagens em Saúde Mental Infantojuvenil- Fortaleza/CE,2026-01-26,7,,1670.0
+9,I Congresso Online Internacional: Boas Práticas em Saúde Mental e Psicologia Clinica,2026-01-27,4,,280.0
+10,II Congresso Internacional: Boas Práticas em Saúde Mental no Cuidado aos Usuários de Álcool e outras Drogas- Belo Horizonte/MG,2026-01-27,8,,1927.0
+11,IX Congresso Internacional em Novas Abordagens em Saúde Mental - Salvador/BA,2026-01-27,13,,3808.0
+12,"II Congresso Internacional de Boas Práticas em Saúde Mental: Comportamento suicida, autolesão e luto- Curitiba/PR",2026-01-27,9,,2651.0
+14,VIII Congresso Internacional: Novas Abordagens em Saúde Mental Infantojuvenil- Fortaleza/CE,2026-01-27,6,,1654.0
+9,I Congresso Online Internacional: Boas Práticas em Saúde Mental e Psicologia Clinica,2026-01-28,5,,457.0
+10,II Congresso Internacional: Boas Práticas em Saúde Mental no Cuidado aos Usuários de Álcool e outras Drogas- Belo Horizonte/MG,2026-01-28,4,,880.0
+11,IX Congresso Internacional em Novas Abordagens em Saúde Mental - Salvador/BA,2026-01-28,14,,3480.0
+12,"II Congresso Internacional de Boas Práticas em Saúde Mental: Comportamento suicida, autolesão e luto- Curitiba/PR",2026-01-28,7,,1897.0
+14,VIII Congresso Internacional: Novas Abordagens em Saúde Mental Infantojuvenil- Fortaleza/CE,2026-01-28,2,,460.0
+9,I Congresso Online Internacional: Boas Práticas em Saúde Mental e Psicologia Clinica,2026-01-29,7,,530.0
+10,II Congresso Internacional: Boas Práticas em Saúde Mental no Cuidado aos Usuários de Álcool e outras Drogas- Belo Horizonte/MG,2026-01-29,5,,1080.0
+11,IX Congresso Internacional em Novas Abordagens em Saúde Mental - Salvador/BA,2026-01-29,11,,3074.0
+12,"II Congresso Internacional de Boas Práticas em Saúde Mental: Comportamento suicida, autolesão e luto- Curitiba/PR",2026-01-29,6,,1500.0
+13,VII Congresso Online Internacional: Boas Práticas em Saúde Mental,2026-01-29,4,,305.0
+14,VIII Congresso Internacional: Novas Abordagens em Saúde Mental Infantojuvenil- Fortaleza/CE,2026-01-29,7,,1864.0
+9,I Congresso Online Internacional: Boas Práticas em Saúde Mental e Psicologia Clinica,2026-01-31,20,,1687.0
+10,II Congresso Internacional: Boas Práticas em Saúde Mental no Cuidado aos Usuários de Álcool e outras Drogas- Belo Horizonte/MG,2026-01-31,22,,4920.0
+11,IX Congresso Internacional em Novas Abordagens em Saúde Mental - Salvador/BA,2026-01-31,67,,17915.0
+12,"II Congresso Internacional de Boas Práticas em Saúde Mental: Comportamento suicida, autolesão e luto- Curitiba/PR",2026-01-31,54,,14493.0
+13,VII Congresso Online Internacional: Boas Práticas em Saúde Mental,2026-01-31,4,,340.0
+14,VIII Congresso Internacional: Novas Abordagens em Saúde Mental Infantojuvenil- Fortaleza/CE,2026-01-31,25,,6395.0
+9,I Congresso Online Internacional: Boas Práticas em Saúde Mental e Psicologia Clinica,2026-02-01,2,,140.0
+10,II Congresso Internacional: Boas Práticas em Saúde Mental no Cuidado aos Usuários de Álcool e outras Drogas- Belo Horizonte/MG,2026-02-01,9,,2574.0
+11,IX Congresso Internacional em Novas Abordagens em Saúde Mental - Salvador/BA,2026-02-01,5,,1280.0
+12,"II Congresso Internacional de Boas Práticas em Saúde Mental: Comportamento suicida, autolesão e luto- Curitiba/PR",2026-02-01,8,,2294.0
+13,VII Congresso Online Internacional: Boas Práticas em Saúde Mental,2026-02-01,3,,271.0
+14,VIII Congresso Internacional: Novas Abordagens em Saúde Mental Infantojuvenil- Fortaleza/CE,2026-02-01,1,,250.0
+13,VII Congresso Online Internacional: Boas Práticas em Saúde Mental,2026-01-31,5,,504.0
+9,I Congresso Online Internacional: Boas Práticas em Saúde Mental e Psicologia Clinica,2026-02-02,9,,670.0
+10,II Congresso Internacional: Boas Práticas em Saúde Mental no Cuidado aos Usuários de Álcool e outras Drogas- Belo Horizonte/MG,2026-02-02,5,,1210.0
+11,IX Congresso Internacional em Novas Abordagens em Saúde Mental - Salvador/BA,2026-02-02,9,,2550.0
+12,"II Congresso Internacional de Boas Práticas em Saúde Mental: Comportamento suicida, autolesão e luto- Curitiba/PR",2026-02-02,7,,2585.0
+13,VII Congresso Online Internacional: Boas Práticas em Saúde Mental,2026-02-02,3,,276.0
+14,VIII Congresso Internacional: Novas Abordagens em Saúde Mental Infantojuvenil- Fortaleza/CE,2026-02-02,3,,730.0
+9,I Congresso Online Internacional: Boas Práticas em Saúde Mental e Psicologia Clinica,2026-02-03,7,,550.0
+10,II Congresso Internacional: Boas Práticas em Saúde Mental no Cuidado aos Usuários de Álcool e outras Drogas- Belo Horizonte/MG,2026-02-03,2,,500.0
+11,IX Congresso Internacional em Novas Abordagens em Saúde Mental - Salvador/BA,2026-02-03,11,,2970.0
+12,"II Congresso Internacional de Boas Práticas em Saúde Mental: Comportamento suicida, autolesão e luto- Curitiba/PR",2026-02-03,10,,2800.0
+13,VII Congresso Online Internacional: Boas Práticas em Saúde Mental,2026-02-03,3,,210.0
+14,VIII Congresso Internacional: Novas Abordagens em Saúde Mental Infantojuvenil- Fortaleza/CE,2026-02-03,4,,1157.0
+9,I Congresso Online Internacional: Boas Práticas em Saúde Mental e Psicologia Clinica,2026-02-04,6,,527.0
+10,II Congresso Internacional: Boas Práticas em Saúde Mental no Cuidado aos Usuários de Álcool e outras Drogas- Belo Horizonte/MG,2026-02-04,1,,270.0
+11,IX Congresso Internacional em Novas Abordagens em Saúde Mental - Salvador/BA,2026-02-04,8,,2427.0
+12,"II Congresso Internacional de Boas Práticas em Saúde Mental: Comportamento suicida, autolesão e luto- Curitiba/PR",2026-02-04,7,,1980.0
+13,VII Congresso Online Internacional: Boas Práticas em Saúde Mental,2026-02-04,4,,300.0
+14,VIII Congresso Internacional: Novas Abordagens em Saúde Mental Infantojuvenil- Fortaleza/CE,2026-02-04,4,,1080.0
+9,I Congresso Online Internacional: Boas Práticas em Saúde Mental e Psicologia Clinica,2026-02-05,3,,297.0
+10,II Congresso Internacional: Boas Práticas em Saúde Mental no Cuidado aos Usuários de Álcool e outras Drogas- Belo Horizonte/MG,2026-02-05,2,,500.0
+11,IX Congresso Internacional em Novas Abordagens em Saúde Mental - Salvador/BA,2026-02-05,9,,2510.0
+12,"II Congresso Internacional de Boas Práticas em Saúde Mental: Comportamento suicida, autolesão e luto- Curitiba/PR",2026-02-05,6,,1700.0
+13,VII Congresso Online Internacional: Boas Práticas em Saúde Mental,2026-02-05,5,,457.0
+14,VIII Congresso Internacional: Novas Abordagens em Saúde Mental Infantojuvenil- Fortaleza/CE,2026-02-05,4,,1431.0
+9,I Congresso Online Internacional: Boas Práticas em Saúde Mental e Psicologia Clinica,2026-02-08,11,,1218.0
+10,II Congresso Internacional: Boas Práticas em Saúde Mental no Cuidado aos Usuários de Álcool e outras Drogas- Belo Horizonte/MG,2026-02-08,9,,2604.0
+11,IX Congresso Internacional em Novas Abordagens em Saúde Mental - Salvador/BA,2026-02-08,17,,5565.0
+12,"II Congresso Internacional de Boas Práticas em Saúde Mental: Comportamento suicida, autolesão e luto- Curitiba/PR",2026-02-08,20,,6071.0
+13,VII Congresso Online Internacional: Boas Práticas em Saúde Mental,2026-02-08,8,,688.0
+14,VIII Congresso Internacional: Novas Abordagens em Saúde Mental Infantojuvenil- Fortaleza/CE,2026-02-08,7,,1994.0
+9,I Congresso Online Internacional: Boas Práticas em Saúde Mental e Psicologia Clinica,2026-02-09,9,,944.0
+10,II Congresso Internacional: Boas Práticas em Saúde Mental no Cuidado aos Usuários de Álcool e outras Drogas- Belo Horizonte/MG,2026-02-09,7,,1867.0
+11,IX Congresso Internacional em Novas Abordagens em Saúde Mental - Salvador/BA,2026-02-09,8,,2307.0
+12,"II Congresso Internacional de Boas Práticas em Saúde Mental: Comportamento suicida, autolesão e luto- Curitiba/PR",2026-02-09,16,,4674.0
+13,VII Congresso Online Internacional: Boas Práticas em Saúde Mental,2026-02-09,8,,667.0
+14,VIII Congresso Internacional: Novas Abordagens em Saúde Mental Infantojuvenil- Fortaleza/CE,2026-02-09,3,,760.0
+9,I Congresso Online Internacional: Boas Práticas em Saúde Mental e Psicologia Clinica,2026-02-10,4,,427.0
+10,II Congresso Internacional: Boas Práticas em Saúde Mental no Cuidado aos Usuários de Álcool e outras Drogas- Belo Horizonte/MG,2026-02-10,6,,1754.0
+11,IX Congresso Internacional em Novas Abordagens em Saúde Mental - Salvador/BA,2026-02-10,14,,4194.0
+12,"II Congresso Internacional de Boas Práticas em Saúde Mental: Comportamento suicida, autolesão e luto- Curitiba/PR",2026-02-10,5,,1577.0
+13,VII Congresso Online Internacional: Boas Práticas em Saúde Mental,2026-02-10,2,,160.0
+14,VIII Congresso Internacional: Novas Abordagens em Saúde Mental Infantojuvenil- Fortaleza/CE,2026-02-10,1,,240.0
+9,I Congresso Online Internacional: Boas Práticas em Saúde Mental e Psicologia Clinica,2026-02-11,4,,360.0
+10,II Congresso Internacional: Boas Práticas em Saúde Mental no Cuidado aos Usuários de Álcool e outras Drogas- Belo Horizonte/MG,2026-02-11,4,,1127.0
+11,IX Congresso Internacional em Novas Abordagens em Saúde Mental - Salvador/BA,2026-02-11,12,,3387.0
+12,"II Congresso Internacional de Boas Práticas em Saúde Mental: Comportamento suicida, autolesão e luto- Curitiba/PR",2026-02-11,9,,2420.0
+13,VII Congresso Online Internacional: Boas Práticas em Saúde Mental,2026-02-11,3,,250.0
+14,VIII Congresso Internacional: Novas Abordagens em Saúde Mental Infantojuvenil- Fortaleza/CE,2026-02-11,3,,877.0
+9,I Congresso Online Internacional: Boas Práticas em Saúde Mental e Psicologia Clinica,2026-02-12,6,,607.0
+10,II Congresso Internacional: Boas Práticas em Saúde Mental no Cuidado aos Usuários de Álcool e outras Drogas- Belo Horizonte/MG,2026-02-12,6,,1707.0
+11,IX Congresso Internacional em Novas Abordagens em Saúde Mental - Salvador/BA,2026-02-12,3,,810.0
+12,"II Congresso Internacional de Boas Práticas em Saúde Mental: Comportamento suicida, autolesão e luto- Curitiba/PR",2026-02-12,9,,3205.0
+13,VII Congresso Online Internacional: Boas Práticas em Saúde Mental,2026-02-12,6,,547.0
+14,VIII Congresso Internacional: Novas Abordagens em Saúde Mental Infantojuvenil- Fortaleza/CE,2026-02-12,7,,2157.0
+9,I Congresso Online Internacional: Boas Práticas em Saúde Mental e Psicologia Clinica,2026-02-17,26,,2435.0
+10,II Congresso Internacional: Boas Práticas em Saúde Mental no Cuidado aos Usuários de Álcool e outras Drogas- Belo Horizonte/MG,2026-02-17,13,,3604.0
+11,IX Congresso Internacional em Novas Abordagens em Saúde Mental - Salvador/BA,2026-02-17,20,,5667.0
+12,"II Congresso Internacional de Boas Práticas em Saúde Mental: Comportamento suicida, autolesão e luto- Curitiba/PR",2026-02-17,37,,10765.0
+13,VII Congresso Online Internacional: Boas Práticas em Saúde Mental,2026-02-17,9,,
+14,VIII Congresso Internacional: Novas Abordagens em Saúde Mental Infantojuvenil- Fortaleza/CE,2026-02-17,21,,5634.0
+9,I Congresso Online Internacional: Boas Práticas em Saúde Mental e Psicologia Clinica,2026-02-18,6,,547.0
+10,II Congresso Internacional: Boas Práticas em Saúde Mental no Cuidado aos Usuários de Álcool e outras Drogas- Belo Horizonte/MG,2026-02-18,1,,230.0
+11,IX Congresso Internacional em Novas Abordagens em Saúde Mental - Salvador/BA,2026-02-18,4,,1080.0
+12,"II Congresso Internacional de Boas Práticas em Saúde Mental: Comportamento suicida, autolesão e luto- Curitiba/PR",2026-02-18,7,,2214.0
+13,VII Congresso Online Internacional: Boas Práticas em Saúde Mental,2026-02-18,2,,160.0
+15,IX Congresso Internacional: Novas Abordagens em Saúde Mental – IPUB/UFRJ,2026-02-18,4,,880.0
+9,I Congresso Online Internacional: Boas Práticas em Saúde Mental e Psicologia Clinica,2026-02-19,11,,890.0
+10,II Congresso Internacional: Boas Práticas em Saúde Mental no Cuidado aos Usuários de Álcool e outras Drogas- Belo Horizonte/MG,2026-02-19,3,,770.0
+11,IX Congresso Internacional em Novas Abordagens em Saúde Mental - Salvador/BA,2026-02-19,5,,1390.0
+12,"II Congresso Internacional de Boas Práticas em Saúde Mental: Comportamento suicida, autolesão e luto- Curitiba/PR",2026-02-19,1,,300.0
+13,VII Congresso Online Internacional: Boas Práticas em Saúde Mental,2026-02-19,5,,390.0
+14,VIII Congresso Internacional: Novas Abordagens em Saúde Mental Infantojuvenil- Fortaleza/CE,2026-02-19,2,,677.0
+15,IX Congresso Internacional: Novas Abordagens em Saúde Mental – IPUB/UFRJ,2026-02-19,2,,480.0
+9,I Congresso Online Internacional: Boas Práticas em Saúde Mental e Psicologia Clinica,2026-02-22,11,,957.0
+10,II Congresso Internacional: Boas Práticas em Saúde Mental no Cuidado aos Usuários de Álcool e outras Drogas- Belo Horizonte/MG,2026-02-22,10,,2507.0
+11,IX Congresso Internacional em Novas Abordagens em Saúde Mental - Salvador/BA,2026-02-22,33,,9724.0
+13,VII Congresso Online Internacional: Boas Práticas em Saúde Mental,2026-02-22,16,,1287.0
+14,VIII Congresso Internacional: Novas Abordagens em Saúde Mental Infantojuvenil- Fortaleza/CE,2026-02-22,9,,2714.0
+15,IX Congresso Internacional: Novas Abordagens em Saúde Mental – IPUB/UFRJ,2026-02-22,7,,1600.0

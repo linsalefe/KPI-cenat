@@ -1,0 +1,42 @@
+services:
+  db:
+    image: postgres:16
+    container_name: cenat-db
+    restart: always
+    environment:
+      POSTGRES_USER: cenat_user
+      POSTGRES_PASSWORD: cenat_pass_2026
+      POSTGRES_DB: cenat_dash
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+  backend:
+    build: ./backend
+    container_name: cenat-backend
+    restart: always
+    ports:
+      - "8000:8000"
+    environment:
+      DATABASE_URL: postgresql://cenat_user:cenat_pass_2026@db:5432/cenat_dash
+      SECRET_KEY: cenat-secret-key-2026-mudar-em-prod
+    depends_on:
+      - db
+    volumes:
+      - ./backend:/app
+
+  frontend:
+    build: ./frontend
+    container_name: cenat-frontend
+    restart: always
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+
+volumes:
+  pgdata:
